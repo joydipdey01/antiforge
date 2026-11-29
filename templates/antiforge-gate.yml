@@ -1,0 +1,23 @@
+# ANTIFORGE verification gate for your own project's CI. Copyright (c) 2026 Joydip Dey. All Rights Reserved.
+# Copy to .github/workflows/ and adjust. Requires verify.py from af-verification-testing in your repo or an install step.
+name: antiforge-gate
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies (adapt to your stack)
+        run: |
+          if [ -f package.json ]; then npm ci; fi
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+      - name: Verify
+        run: python path/to/verify.py . | tee verify.log
+      - name: Fail unless verdict is PASS
+        run: grep -q "ANTIFORGE-VERDICT: PASS" verify.log

@@ -1,0 +1,336 @@
+{
+  "project": "ANTIFORGE",
+  "version": "1.1.0",
+  "author": "Joydip Dey",
+  "skills": [
+    {
+      "name": "af-accessibility-engineering",
+      "category": "Design and Experience",
+      "title": "Accessibility Engineering",
+      "description": "Make interfaces usable by everyone: semantic HTML, keyboard support, focus management, ARIA used correctly, color contrast, and screen reader behavior, aligned with WCAG 2.2 AA. Use on all UI work.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-adversarial-review",
+      "category": "Agent Operations",
+      "title": "Adversarial Review and Pre-Mortem",
+      "description": "Attack your own plan or change before shipping: run a pre-mortem, look for edge cases, security holes, concurrency problems, migration hazards, and missing rollback. Use for high-risk work, architecture decisions, and before presenting any plan for approval.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-agentic-coding-loop",
+      "category": "Core Intelligence",
+      "title": "Agentic Coding Loop",
+      "description": "The core senior-engineer loop for autonomous coding: observe, hypothesize, make a minimal change, run the check, read the result, repeat. Use whenever you are about to write or modify code.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-ai-llm-integration",
+      "category": "Engineering",
+      "title": "AI and LLM Integration",
+      "description": "Integrate language models into applications safely: prompt design, structured outputs, tool use, retrieval, streaming, evaluation, cost control, and prompt-injection defenses. Use when building AI-powered features.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-animation-interaction",
+      "category": "Design and Experience",
+      "title": "Animation and Interaction Design",
+      "description": "Add purposeful, performant motion and micro-interactions with CSS, the Web Animations API, or animation libraries, including reduced-motion support. Use when adding transitions, scroll effects, or interactive feedback.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-api-design-integration",
+      "category": "Engineering",
+      "title": "API Design and Integration",
+      "description": "Design clean REST or RPC APIs and integrate third-party services safely: contracts, versioning, pagination, errors, retries, webhooks, and secrets. Use when exposing or consuming APIs.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-automated-testing-qa",
+      "category": "Quality",
+      "title": "Automated Testing and QA",
+      "description": "Design and write reliable tests across the pyramid: unit, integration, contract, end-to-end, and visual; manage fixtures, flakiness, and coverage meaningfully. Use when adding or improving tests.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-baas-supabase-firebase",
+      "category": "Engineering",
+      "title": "Backend-as-a-Service: Supabase and Firebase",
+      "description": "Build secure apps on Supabase (Postgres, auth, row-level security, storage, edge functions) or Firebase (Auth, Firestore, rules, storage, functions): data modeling, security rules, client and server usage, and key handling. Use when the project uses a hosted backend platform.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-backend-engineering",
+      "category": "Engineering",
+      "title": "Backend Engineering",
+      "description": "Build reliable services: layered structure, validation, authentication, authorization, background jobs, caching, idempotency, and structured logging. Use for server-side features and services.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-change-discipline",
+      "category": "Core Intelligence",
+      "title": "Change Discipline and Consistency",
+      "description": "Keep edits minimal, scoped, and consistent with the surrounding project: avoid drive-by changes, preserve conventions, and keep naming, structure, and style uniform. Use during every edit.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-code-optimization-refactoring",
+      "category": "Engineering",
+      "title": "Code Optimization and Refactoring",
+      "description": "Improve structure and efficiency safely: characterize behavior with tests, refactor in small reversible steps, and optimize only measured hot spots. Use for cleanup, tech debt, or slow code.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-code-review",
+      "category": "Quality",
+      "title": "Code Review",
+      "description": "Review code like a senior engineer: correctness, security, design, tests, readability, and performance, with prioritized, actionable feedback. Use for reviewing diffs, pull requests, or your own work before handing it over.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-context-management",
+      "category": "Agent Operations",
+      "title": "Context Management",
+      "description": "Use the model's context window deliberately on large codebases and long sessions: read selectively, summarize, checkpoint, and keep critical facts near the top. Use when a task spans many files, many steps, or a long conversation.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-data-visualization",
+      "category": "Design and Experience",
+      "title": "Data Visualization and Dashboards",
+      "description": "Design clear charts and dashboards: choose the right chart, encode data honestly, handle large data, and make visuals accessible and responsive. Use when presenting data in charts, reports, or analytics screens.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-database-architecture",
+      "category": "Engineering",
+      "title": "Database Architecture",
+      "description": "Design schemas, indexes, queries, migrations, and transactions for SQL and document databases, including multi-tenant and audit needs. Use when creating or changing persistent data models.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-deep-reasoning",
+      "category": "Core Intelligence",
+      "title": "Deep Reasoning",
+      "description": "Structured reasoning for hard, ambiguous, or high-stakes problems: define the problem, enumerate hypotheses and options, test them against evidence, and decide with explicit trade-offs. Use when the first obvious answer may be wrong.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-dependency-management",
+      "category": "Engineering",
+      "title": "Dependency Management",
+      "description": "Choose, add, update, and remove dependencies responsibly: vetting, version pinning, lockfiles, audits, license checks, and upgrade strategies. Use when touching package manifests.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-design-system-engineering",
+      "category": "Design and Experience",
+      "title": "Design System Engineering",
+      "description": "Build and maintain a component library and token system: naming, theming and dark mode, variants, documentation, accessibility contracts, and versioning. Use when a UI needs consistency across many screens or teams.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-devops-deployment",
+      "category": "DevOps and Delivery",
+      "title": "DevOps and Deployment",
+      "description": "Containerize, configure, deploy, and operate applications: Dockerfiles, environment management, CI/CD, hosting choices, health checks, rollbacks, and monitoring. Use when preparing to ship or run software.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-documentation-generation",
+      "category": "Documentation",
+      "title": "Documentation Generation",
+      "description": "Produce accurate, well-structured documentation: READMEs, API references, architecture docs, runbooks, and inline comments, derived from the real code. Use when documenting or when onboarding material is missing.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-error-handling-observability",
+      "category": "Engineering",
+      "title": "Error Handling and Observability",
+      "description": "Design failure behavior and visibility: error taxonomies, user-facing messages, structured logging, metrics, tracing, and alerting. Use when building reliable features or improving production insight.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-frontend-engineering",
+      "category": "Engineering",
+      "title": "Frontend Engineering",
+      "description": "Build maintainable, performant, accessible front ends: component structure, state management, data fetching, forms, and styling systems. Use for any UI implementation work.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-fullstack-delivery",
+      "category": "Engineering",
+      "title": "Full-Stack Delivery",
+      "description": "Deliver complete, working full-stack applications end to end: data model, API, UI, auth, validation, errors, tests, and deployment. Use when asked to build an app or feature rather than a demo.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-git-github-workflows",
+      "category": "DevOps and Delivery",
+      "title": "Git and GitHub Workflows",
+      "description": "Professional version control: branching, atomic commits, conventional messages, pull requests, reviews, releases, tags, and Actions. Use for repo setup, commits, PRs, and release management.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-go-engineering",
+      "category": "Languages",
+      "title": "Go Engineering",
+      "description": "Write idiomatic, testable Go: package layout, error handling, interfaces, concurrency with goroutines and contexts, table-driven tests, and tooling. Use for Go services, CLIs, and libraries.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-honest-reporting",
+      "category": "Agent Operations",
+      "title": "Honest Evidence-Based Reporting",
+      "description": "Write final reports that separate what was verified from what was not, quote real command results, and avoid unsupported claims such as should work or looks good. Use when finishing any task or summarizing results.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-mobile-app-development",
+      "category": "Engineering",
+      "title": "Mobile App Development",
+      "description": "Build mobile apps with React Native or Expo and native conventions: navigation, state, offline behavior, permissions, performance, accessibility, and release builds. Use when the target is iOS or Android.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-orchestrator",
+      "category": "Core Intelligence",
+      "title": "ANTIFORGE Orchestrator",
+      "description": "Entry point for any non-trivial software task. Classifies the request, sets a risk level, selects which ANTIFORGE skills to load, and enforces the understand-plan-build-verify-report loop. Use at the start of feature, bug, refactor, or greenfield work.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-parallel-workflows",
+      "category": "Agent Operations",
+      "title": "Parallel Work and Role Separation",
+      "description": "Speed up agentic work by batching independent reads and commands together and by separating roles (explorer, planner, builder, verifier), including parallel workstreams that touch different files. Use when many independent lookups are needed or work splits cleanly.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-performance-engineering",
+      "category": "Quality",
+      "title": "Performance Engineering",
+      "description": "Measure and improve performance end to end: Core Web Vitals, bundle size, rendering, network, database queries, and memory. Use when something is slow or before launch.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-premium-ui-design",
+      "category": "Design and Experience",
+      "title": "Premium UI/UX Design",
+      "description": "Create distinctive, high-craft interfaces with strong visual hierarchy, a deliberate design system, typography, color, spacing, and motion, avoiding generic template-looking output. Use for any visual front-end work.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-project-planning-execution",
+      "category": "Core Intelligence",
+      "title": "Project Planning and Execution",
+      "description": "Break complex work into ordered, verifiable stages with clear done-criteria, then execute stage by stage while tracking progress and re-planning when facts change. Use for any task with three or more steps.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-project-recon",
+      "category": "Core Intelligence",
+      "title": "Project Reconnaissance",
+      "description": "Build a complete mental model of an existing codebase before changing it: stack, entry points, architecture, conventions, dependencies, tests, and risks. Use before modifying any unfamiliar project.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-python-engineering",
+      "category": "Languages",
+      "title": "Python Engineering",
+      "description": "Write idiomatic, typed, tested Python: project layout, packaging, virtual environments, type hints, dataclasses, async, CLIs, and web back ends. Use for Python code of any size.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-react-nextjs",
+      "category": "Frameworks",
+      "title": "React and Next.js",
+      "description": "Modern React and Next.js practice: server and client components, routing, data fetching, caching, forms and mutations, metadata, and deployment. Use when the project uses React or Next.js.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-research-technical-analysis",
+      "category": "Research",
+      "title": "Research and Technical Analysis",
+      "description": "Investigate technologies, libraries, standards, and approaches rigorously: gather primary sources, compare options on defined criteria, check versions and maintenance, and report with citations and confidence levels. Use before adopting technology or when facts are uncertain.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-responsive-design",
+      "category": "Design and Experience",
+      "title": "Responsive Design",
+      "description": "Build layouts that adapt from small phones to large desktops using fluid grids, container queries, relative units, and touch-friendly targets. Use for any layout work.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-risk-assessment",
+      "category": "Agent Operations",
+      "title": "Risk Assessment and Checkpoints",
+      "description": "Rate a change by blast radius and reversibility (R0 safe, R1 standard, R2 critical) and apply the matching amount of process, including a user checkpoint for critical work. Use before starting any task that could be hard to undo, such as auth, schema, deletion, deployment, or dependency changes.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-root-cause-debugging",
+      "category": "Core Intelligence",
+      "title": "Root Cause Debugging",
+      "description": "Systematic debugging: reproduce, isolate, form hypotheses, prove the cause, fix the cause rather than the symptom, and add a regression test. Use for any bug, crash, flaky test, or unexpected behavior.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-rust-engineering",
+      "category": "Languages",
+      "title": "Rust Engineering",
+      "description": "Write safe, idiomatic Rust: ownership and borrowing, error handling with Result, traits, async with a runtime, cargo workspaces, testing, and clippy discipline. Use for Rust applications and libraries.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-security-hardening",
+      "category": "Security",
+      "title": "Security Hardening",
+      "description": "Apply secure-by-default engineering: input validation, authentication, authorization, secrets, dependency risk, injection and XSS defenses, headers, and logging. Use for any code that handles users, data, or the network.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-senior-architect",
+      "category": "Engineering",
+      "title": "Senior Software Architect",
+      "description": "Design system and application architecture: boundaries, data flow, technology selection, and trade-offs, recorded as lightweight decision records. Use for new systems, major features, or when structure is unclear.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-session-memory",
+      "category": "Agent Operations",
+      "title": "Session Notes and Failure Memory",
+      "description": "Keep lightweight, file-based working notes for a project so decisions, conventions, and failed approaches survive across sessions and are not repeated. Use at the start of work to read notes and whenever you learn something durable or an approach fails.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-threejs-3d-web",
+      "category": "Design and Experience",
+      "title": "3D Web Development",
+      "description": "Build performant 3D experiences in the browser with Three.js and React Three Fiber: scene setup, cameras, lighting, materials, models, interaction, and optimization. Use for 3D, WebGL, or immersive web visuals.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-typescript-javascript",
+      "category": "Languages",
+      "title": "TypeScript and JavaScript",
+      "description": "Strict, modern TypeScript and JavaScript: type modeling, async patterns, module structure, runtime validation, tooling, and Node.js services. Use for any JS or TS code.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-ux-flows-information-architecture",
+      "category": "Design and Experience",
+      "title": "UX Flows and Information Architecture",
+      "description": "Plan user experience before pixels: user goals, journeys, information architecture, navigation, content design, and usability heuristics, then validate with simple tests. Use before designing screens or when a product feels confusing.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "af-verification-testing",
+      "category": "Core Intelligence",
+      "title": "Verification Before Claiming Done",
+      "description": "Prove that work is correct before reporting it: run tests, builds, linters, and manual checks, and report exactly what was and was not verified. Use at the end of every task.",
+      "version": "1.1.0"
+    }
+  ]
+}
