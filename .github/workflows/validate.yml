@@ -23,4 +23,6 @@ jobs:
       - name: Run tests
         run: python -m unittest discover -s tests -v
       - name: Dogfood verify.py on this repository
-        run: python skills/af-verification-testing/scripts/verify.py . | tee verify.log && grep -q "ANTIFORGE-VERDICT: PASS" verify.log
+        run: |
+          python skills/af-verification-testing/scripts/verify.py . | tee verify.log
+          grep -q "ANTIFORGE-VERDICT: PASS" verify.log
